@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axborot Portali — Dolzarb Ma'lumotlar</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="logo">Axborot Portali</a>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Maqolalardan qidirish..." />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="filters" id="categoryFilters">
+      <button type="button" class="filter-btn active" data-category="all">Barchasi</button>
+      <button type="button" class="filter-btn" data-category="texnologiya">Texnologiya</button>
+      <button type="button" class="filter-btn" data-category="talim">Ta'lim</button>
+      <button type="button" class="filter-btn" data-category="jamiyat">Jamiyat</button>
+    </div>
+
+    <section class="grid" id="articlesGrid">
+      <article class="card" data-category="texnologiya">
+        <div>
+          <span class="tag">Texnologiya</span>
+          <h2>Web-ilovalarda tezkor qidiruv va filtrlash</h2>
+          <p>Foydalanuvchilar sahifani qayta yuklamasdan kerakli ma'lumotni tez topishi uchun sodda yondashuvlar.</p>
+        </div>
+        <div class="card-footer">
+          <span>16.12.2026</span>
+          <button
+            type="button"
+            class="read-btn"
+            data-title="Web-ilovalarda tezkor qidiruv va filtrlash"
+            data-meta="Rukn: Texnologiya • Sana: 16.12.2026"
+            data-body="Kichik va o'rta axborot saytlarida maqolalarni rukn va kalit so'z bo'yicha saralash foydalanuvchi tajribasini sezilarli yaxshilaydi. Loyiha kattalashgan sari ushbu mantiqni ma'lumotlar bazasi so'rovlari bilan birlashtirish mumkin."
+          >O'qish →</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="talim">
+        <div>
+          <span class="tag">Ta'lim</span>
+          <h2>Mustaqil dasturlashda loyiha asosida o'rganish</h2>
+          <p>Nazariy bilimlarni kichik amaliy saytlar va dasturlar yaratish orqali mustahkamlash usullari.</p>
+        </div>
+        <div class="card-footer">
+          <span>15.12.2026</span>
+          <button
+            type="button"
+            class="read-btn"
+            data-title="Mustaqil dasturlashda loyiha asosida o'rganish"
+            data-meta="Rukn: Ta'lim • Sana: 15.12.2026"
+            data-body="Har bir yangi mavzuni kichik funksiyaga aylantirish — masalan, modal oyna, filtr yoki forma tekshiruvi — xatolarni tez ko'rish va ularni tuzatish ko'nikmasini shakllantiradi."
+          >O'qish →</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="jamiyat">
+        <div>
+          <span class="tag">Jamiyat</span>
+          <h2>Axborot madaniyati va manbalarni tekshirish</h2>
+          <p>Kunlik yangiliklarni o'qishda sana, muallif va birlamchi manbaga e'tibor berishning ahamiyati.</p>
+        </div>
+        <div class="card-footer">
+          <span>14.12.2026</span>
+          <button
+            type="button"
+            class="read-btn"
+            data-title="Axborot madaniyati va manbalarni tekshirish"
+            data-meta="Rukn: Jamiyat • Sana: 14.12.2026"
+            data-body="Ishonchli axborot resurslari ma'lumotning qachon tayyorlanganini aniq ko'rsatadi, sarlavhani mazmunga mos yozadi va o'quvchiga ortiqcha shovqinsiz aniq fakt taqdim etadi."
+          >O'qish →</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="texnologiya">
+        <div>
+          <span class="tag">Texnologiya</span>
+          <h2>CSS Grid va Flexbox yordamida moslashuvchan sahifa</h2>
+          <p>Kompyuter, planshet va telefon ekranlarida kartochkalarni tartibli joylashtirish qoidalari.</p>
+        </div>
+        <div class="card-footer">
+          <span>13.12.2026</span>
+          <button
+            type="button"
+            class="read-btn"
+            data-title="CSS Grid va Flexbox yordamida moslashuvchan sahifa"
+            data-meta="Rukn: Texnologiya • Sana: 13.12.2026"
+            data-body="CSS Grid yordamida maqola kartochkalarini ekran kengligiga qarab avtomatik joylashtirish mumkin, Flexbox esa sarlavha, pastki qism va tugmalarni bir tekis hizalashga yordam beradi."
+          >O'qish →</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="talim">
+        <div>
+          <span class="tag">Ta'lim</span>
+          <h2>Semantik HTML teglari nimaga kerak?</h2>
+          <p>Sahifa tuzilmasini aniq ifodalash, kodni o'qishni osonlashtirish va qidiruv tizimlariga moslash.</p>
+        </div>
+        <div class="card-footer">
+          <span>12.12.2026</span>
+          <button
+            type="button"
+            class="read-btn"
+            data-title="Semantik HTML teglari nimaga kerak?"
+            data-meta="Rukn: Ta'lim • Sana: 12.12.2026"
+            data-body="header, nav, main, section, article va footer kabi teglar sahifaning qaysi qismi nimaga javob berishini aniq ko'rsatadi. Bu kodni boshqarishni ham, foydalanuvchi uchun qulaylikni ham oshiradi."
+          >O'qish →</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="jamiyat">
+        <div>
+          <span class="tag">Jamiyat</span>
+          <h2>Raqamli savodxonlik va shaxsiy ma'lumotlar xavfsizligi</h2>
+          <p>Internetda ma'lumot almashishda parollar, shubhali havolalar va akkaunt himoyasiga oid asosiy qoidalar.</p>
+        </div>
+        <div class="card-footer">
+          <span>11.12.2026</span>
+          <button
+            type="button"
+            class="read-btn"
+            data-title="Raqamli savodxonlik va shaxsiy ma'lumotlar xavfsizligi"
+            data-meta="Rukn: Jamiyat • Sana: 11.12.2026"
+            data-body="Har bir servis uchun alohida kuchli parol ishlatish, noma'lum havolalarga shoshilmasdan kirish va ikki bosqichli autentifikatsiyani yoqish kundalik raqamli xavfsizlikning eng samarali usullaridir."
+          >O'qish →</button>
+        </div>
+      </article>
+    </section>
+
+    <div class="empty-msg" id="emptyMessage">
+      So'rovingizga mos maqola topilmadi.
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="articleModal">
+    <div class="modal-box">
+      <div class="modal-top">
+        <span class="tag" id="modalCategory">Maqola</span>
+        <button type="button" class="close-btn" id="closeModal" aria-label="Yopish">&times;</button>
+      </div>
+      <h3 id="modalTitle"></h3>
+      <div class="modal-meta" id="modalMeta"></div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    Axborot Portali • Namuna loyiha
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
